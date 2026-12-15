@@ -1,0 +1,4 @@
+*.img
+*.sha256
+*.exe
+build.txt
