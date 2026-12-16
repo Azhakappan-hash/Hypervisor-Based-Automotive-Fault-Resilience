@@ -2,3 +2,9 @@
 *.sha256
 *.exe
 build.txt
+*.img
+*.ifs
+*.bin
+*.zip
+build.txt
+cluster_ui
